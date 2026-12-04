@@ -14,6 +14,14 @@
  
  `Python` · `SQLite` · `CustomTkinter`
  
+ ## Colaboración
+ 
+ ### [Chispa App](https://github.com/Alexander777444/ChispAPP)
+ Prototipo visual de una aplicación educativa para primaria, con lecciones, evaluaciones y recompensas. El proyecto está enfocado actualmente en validar la experiencia de usuario; React Native y Supabase forman parte de las siguientes etapas.
+ 
+ `Prototipo UI/UX` · `Educación` · `React Native (planificado)` · `Supabase (planificado)`
+
+ 
  ## Tecnologías
  
  **Lenguajes:** Java · TypeScript · Python  
