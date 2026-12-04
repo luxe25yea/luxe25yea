@@ -1,20 +1,20 @@
-
  # ¡Hola! Soy luxe25yea 👋
  
- Me interesa desarrollar aplicaciones web y herramientas de gestión. En mis proyectos trabajo con Java, TypeScript y Python.
+ Me gusta crear software útil y aprender construyendo proyectos. He trabajado en aplicaciones web con **Java, Spring Boot, React y TypeScript**, y en herramientas de escritorio con **Python**.
  
  ## Proyectos destacados
  
  ### [Sistema de citas](https://github.com/luxe25yea/sistema-citas)
- Sistema web para gestionar pacientes, citas y notificaciones. Incluye una interfaz en React y servicios backend con Spring Boot.
+ Una aplicación web para organizar pacientes, citas y notificaciones. El proyecto combina una interfaz en React con servicios backend en Spring Boot y puede ejecutarse con Docker Compose.
  
- **Tecnologías:** Java · Spring Boot · React · TypeScript · Docker
+ `Java` · `Spring Boot` · `React` · `TypeScript` · `Docker`
  
  ### [Gestor de salarios](https://github.com/luxe25yea/gestordesalarios)
- Aplicación de escritorio para administrar empleados, registrar jornadas y calcular nóminas.
+ Una aplicación de escritorio para administrar empleados, registrar jornadas de trabajo y calcular nóminas.
  
- **Tecnologías:** Python · SQLite · CustomTkinter
+ `Python` · `SQLite` · `CustomTkinter`
  
  ## Tecnologías
  
- `Java` · `Spring Boot` · `TypeScript` · `React` · `Python` · `Docker` · `SQLite`
+ **Lenguajes:** Java · TypeScript · Python  
+ **Frameworks y herramientas:** Spring Boot · React · Docker · SQLite
